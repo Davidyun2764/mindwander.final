@@ -1,0 +1,2 @@
+ts,work_min,rest_min,recommended_stim,recommend_reason,chosen_stim,pre_rt,post_rt,pre_err,post_err,pre_idea,post_idea,d_rt,d_err,d_idea,mwi
+2025-12-16T09:22:05,25,2,S1_VisualPulse,exploit(학습된 최선 추천),S3_BreathGuide,,,0,0,0,0,0.0,0.0,0.0,0.0
